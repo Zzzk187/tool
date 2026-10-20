@@ -1,1 +1,1 @@
-自用
+自用/For personal use
